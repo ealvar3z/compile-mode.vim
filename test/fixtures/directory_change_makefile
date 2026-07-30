@@ -1,0 +1,4 @@
+.PHONY: error
+
+error:
+	@echo "directory_change_makefile, line 1, char 1:"
